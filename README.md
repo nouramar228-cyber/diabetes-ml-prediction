@@ -1,2 +1,2 @@
 # diabetes-ml-prediction
-Diabetes prediction using machine learning classification models.
+Machine learning project for predicting diabetes using classification models and preprocessing pipelines.
